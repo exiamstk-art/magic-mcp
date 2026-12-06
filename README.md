@@ -85,6 +85,17 @@ Store listings:
 
 The plugin config expects the API key in the `API_KEY_21ST` variable in every client.
 
+### Skill only (any agent)
+
+To install just the `21st-ui` skill, without the plugin, use the [`skills`](https://github.com/vercel-labs/skills) CLI (Node.js 22+). It works for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and the other agents the CLI supports:
+
+```bash
+npx skills add 21st-dev/magic-mcp --skill 21st-ui              # interactive: choose agents
+npx skills add 21st-dev/magic-mcp --skill 21st-ui -a claude-code -y
+```
+
+The skill drives the 21st MCP server, so install the MCP as well (see above).
+
 ## Links
 
 - 21st MCP setup & API keys: https://21st.dev/mcp
